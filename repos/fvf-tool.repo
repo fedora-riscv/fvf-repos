@@ -1,0 +1,6 @@
+[fvf-tool]
+name=Fedora-V Force Tools
+baseurl=https://openkoji.iscas.ac.cn/kojifiles/repos/fvf-tool/latest/riscv64/
+enabled=1
+gpgcheck=0
+skip_if_unavailable=True
